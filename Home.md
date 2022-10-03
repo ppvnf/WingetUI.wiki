@@ -26,7 +26,7 @@ It's easy! Download and install the latest version of WingetUI by clicking [here
 
 You can also install WingetUI from winget: `winget install wingetui`
 
-You can also install the app through [Scoop](https://scoop.sh/) (⚠️might cause issues, please install manually for the moment) since it's part of the Extras bucket (scoop bucket add extras).
+You can also install the app through [Scoop](https://scoop.sh/) (⚠️might cause issues, please install manually for the moment) since it's part of the Extras bucket (`scoop bucket add extras`).
 
 To install it that way, execute the following in a CLI: `scoop install wingetui`
 
@@ -37,8 +37,8 @@ _You have arrived at the end of the section. [Return to top](#wingetui)_
 
 # Common Problems
 
-**Q: I am unable to install/update a certain Winget package**<br>
-A: This is likely a winget-cli issue.<br>
+**Q: I am unable to update some Winget package**<br>
+A: This is likely a winget-cli issue. Please check if it is possible to install/update the package through PowerShell or cmd using the commands `winget upgrade` or `winget install` (for example: `winget upgrade --id Microsoft.PowerToys`). If this doesn't work you may try to get help at https://github.com/microsoft/winget-pkgs.<br>
 
 **Q: Can WingetUI be in my language?**<br>
 A: Not yet. See more details at https://github.com/martinet101/WingetUI/issues/67 <br>
