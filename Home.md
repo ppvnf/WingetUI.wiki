@@ -14,37 +14,35 @@ AppGet was supported in release 0.3, but since that project has been discontinue
     - [Overview](#wingetui)<br>
     - [How does it work (Nerd section)](#how-does-it-work-nerd-section)<br>
     - [Third-party libraries](#third-party-libraries)
- 2. [Installation](#wingetui-installation)<br>
- 3. [Running and building the source code](#running-and-building-the-source-code)
+ 2. [Common Problems](#common-problems)
+ 3. [Installation](#wingetui-installation)<br>
+ 4. [Running and building the source code](#running-and-building-the-source-code)
     - [Cloning the source code](#cloning-the-source-code)
     - [Installing dependencies](#installing-dependencies)
     - [Running the source code](#running-the-source-code)
     - [Building WingetUI from source](#building-wingetui-from-source)
- 4. [Common Problems](#common-problems)
 
-## How does it work (Nerd Section)
+# Common Problems
 
+**Q: I am unable to install/update a certain Winget package**<br>
+A: This is likely a winget-cli issue.<br>
 
+**Q: Can WingetUI be in my language?**<br>
+A: Not yet. See more details at https://github.com/martinet101/WingetUI/issues/67 <br>
 
-## Third-party libraries
+**Q: My antivirus is telling me that WingetUI is a virus/My antivirus is uninstalling WingetUI/My browser is blocking WingetUI download**<br>
+A: Just whitelist WingetUI on the antivirus quarantine box/antivirus settings<br>
 
-WingetUI has been completely made using [Python 3.10](https://www.python.org/), and it uses some open-source libraries in order to work:
- -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
- -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
- -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
- -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
- -  [Psutil](https://github.com/giampaolo/psutil), to monitor WingetUI's memory usage and prevent memory leaks
- -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a single .exe file
- -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
- - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dialogs and a nice frameless Settings window
- - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 API
+**Q: Will Chocolatey be supported?**<br>
+A: Maybe in the future. See more details at https://github.com/martinet101/WingetUI/issues/56<br>
 
+**Q: Can I add "msstore" as a source for Winget?**<br>
+A: This is not possible nor planned for the near future. See more details at https://github.com/martinet101/WingetUI/issues/87
 
 <br><br>
 _You have arrived at the end of the section. [Return to top](#wingetui)_
 ***
 <br><br>
-
 
 # WingetUI Installation
 
@@ -121,20 +119,22 @@ _You have arrived at the end of the section. [Return to top](#wingetui)_
 ***
 <br><br>
 
-# Common Problems
+# Third-party libraries
 
-**Q: I am unable to install/update a certain Winget package**<br>
-A: This is likely a winget-cli issue.<br>
+WingetUI has been completely made using [Python 3.10](https://www.python.org/), and it uses some open-source libraries in order to work:
+ -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
+ -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
+ -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
+ -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
+ -  [Psutil](https://github.com/giampaolo/psutil), to monitor WingetUI's memory usage and prevent memory leaks
+ -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a single .exe file
+ -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
+ - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dialogs and a nice frameless Settings window
+ - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 API
 
-**Q: Can WingetUI be in my language?**<br>
-A: Not yet. See more details at https://github.com/martinet101/WingetUI/issues/67 <br>
 
-**Q: My antivirus is telling me that WingetUI is a virus/My antivirus is uninstalling WingetUI/My browser is blocking WingetUI download**<br>
-A: Just whitelist WingetUI on the antivirus quarantine box/antivirus settings<br>
-
-**Q: Will Chocolatey be supported?**<br>
-A: Maybe in the future. See more details at https://github.com/martinet101/WingetUI/issues/56<br>
-
-**Q: Can I add "msstore" as a source for Winget?**<br>
-A: This is not possible nor planned for the near future. See more details at https://github.com/martinet101/WingetUI/issues/87
+<br><br>
+_You have arrived at the end of the section. [Return to top](#wingetui)_
+***
+<br><br>
 
