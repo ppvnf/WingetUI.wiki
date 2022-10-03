@@ -97,7 +97,7 @@ pip install -r ./requirements.txt
 <br><br>
 
 ## Running the source code
-1. Open the local repository folder and navigate to a subfolder named WingetUI
+1. Open the local repository folder and navigate to a subfolder named wingetui
 2. Open a Command Prompt or Powershell Window on that folder
 3. Run the following command:
 ```powershell
