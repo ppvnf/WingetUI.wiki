@@ -11,16 +11,29 @@ AppGet was supported in release 0.3, but since that project has been discontinue
 ## Table of contents
 
  1. [WingetUI](#wingetui)</b><br>
-    - [Overview](#wingetui)<br>
-    - [How does it work (Nerd section)](#how-does-it-work-nerd-section)<br>
-    - [Third-party libraries](#third-party-libraries)
- 2. [Common Problems](#common-problems)
- 3. [Installation](#wingetui-installation)<br>
+ 2. [Installation](#wingetui-installation)<br>
+ 3. [Common Problems](#common-problems)
  4. [Running and building the source code](#running-and-building-the-source-code)
     - [Cloning the source code](#cloning-the-source-code)
     - [Installing dependencies](#installing-dependencies)
     - [Running the source code](#running-the-source-code)
     - [Building WingetUI from source](#building-wingetui-from-source)
+5. [Third-party libraries](#third-party-libraries)
+
+# WingetUI Installation
+
+It's easy! Download and install the latest version of WingetUI by clicking [here](https://github.com/martinet101/WingetUI/releases/latest/download/WingetUI.Installer.exe)!
+
+You can also install WingetUI from winget: `winget install wingetui`
+
+You can also install the app through [Scoop](https://scoop.sh/) (⚠️might cause issues, please install manually for the moment) since it's part of the Extras bucket (scoop bucket add extras).
+
+To install it that way, execute the following in a CLI: `scoop install wingetui`
+
+<br><br>
+_You have arrived at the end of the section. [Return to top](#wingetui)_
+***
+<br><br>
 
 # Common Problems
 
@@ -38,21 +51,6 @@ A: Maybe in the future. See more details at https://github.com/martinet101/Winge
 
 **Q: Can I add "msstore" as a source for Winget?**<br>
 A: This is not possible nor planned for the near future. See more details at https://github.com/martinet101/WingetUI/issues/87
-
-<br><br>
-_You have arrived at the end of the section. [Return to top](#wingetui)_
-***
-<br><br>
-
-# WingetUI Installation
-
-It's easy! Download and install the latest version of WingetUI by clicking [here](https://github.com/martinet101/WingetUI/releases/latest/download/WingetUI.Installer.exe)!
-
-You can also install WingetUI from winget: winget install wingetui
-
-You can also install the app through [Scoop](https://scoop.sh/) (⚠️might cause issues, please install manually for the moment) since it's part of the Extras bucket (scoop bucket add extras).
-
-To install it that way, execute the following in a CLI: scoop install wingetui
 
 <br><br>
 _You have arrived at the end of the section. [Return to top](#wingetui)_
@@ -137,4 +135,3 @@ WingetUI has been completely made using [Python 3.10](https://www.python.org/), 
 _You have arrived at the end of the section. [Return to top](#wingetui)_
 ***
 <br><br>
-
