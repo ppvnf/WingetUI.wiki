@@ -15,8 +15,6 @@ AppGet was supported in release 0.3, but since that project has been discontinue
     - [How does it work (Nerd section)](#how-does-it-work-nerd-section)<br>
     - [Third-party libraries](#third-party-libraries)
  2. [Installation](#wingetui-installation)<br>
-    - [Microsoft Store Installation](#microsoft-store-installation)<br>
-    - [Legacy Installation](#legacy-installation)<br>
  3. [Running and building the source code](#running-and-building-the-source-code)
     - [Cloning the source code](#cloning-the-source-code)
     - [Installing dependencies](#installing-dependencies)
@@ -25,11 +23,8 @@ AppGet was supported in release 0.3, but since that project has been discontinue
  4. [Common Problems](#common-problems)
 
 ## How does it work (Nerd Section)
-Since Microsoft does not allow third-party programs to modify any taskbar section to prevent people from tweaking Windows 11, using an app like [T-Clock](https://github.com/White-Tiger/T-Clock) wouldn't have worked, because the taskbar has been entirely rewritten <b>without room for the modifications.</b>. But there are alternatives if we realize that the taskbar is nothing more than a <b>borderless frameless window set to stay on the top</b>: 
 
-Basically, WingetUI places a Frameless Borderless transparent window over the taskbar, and it raises the window continuously to prevent the taskbar from overlaying the clock. 
 
-This is why Elevenclock can be customized and the system clock no, and also why every single function had to be reimplemented, like fullscreen hiding or following the taskbar on the top of the screen. And for positioning the clock, it is just maths. Calculating the coordinates taking in account other displays, monitor scaling variations and other stuff like that.
 
 ## Third-party libraries
 
@@ -52,38 +47,19 @@ _You have arrived at the end of the section. [Return to top](#wingetui)_
 
 
 # WingetUI Installation
-WingetUI is a software distributed, as most software is, prepackaged and with self-executable installers. On this page you will see the two most common installation methods and its steps.
 
-## Microsoft Store installation
-This is the <b>most recommended method</b>, due to its ease and security. You will need to have the latest version of the Microsoft Store and be running Windows 11 (any version).
+It's easy! Download and install the latest version of WingetUI by clicking [here](https://github.com/martinet101/WingetUI/releases/latest/download/WingetUI.Installer.exe)!
 
-1. Open this link: [WingetUI - Microsoft Store](https://somepythonthings.tk/redirect/?wingetuistore)
-2. Click on the <kbd>Get it from Microsoft Store<b></b></kbd> button.
-3. A popup will appear. Click on "Open Microsoft Store" (Note that this step might not be necessary depending on the browser)<br>
-![](https://somepythonthings.tk/programs/wingetui/ms-store/chrome.png)
-4. Click on the <kbd>Install</kbd> button and wait until the installation is done. WingetUI should start straightforward.<br>
-![](https://somepythonthings.tk/programs/wingetui/ms-store/store.png)
+You can also install WingetUI from winget: winget install wingetui
 
-## Legacy Installation
-This install method is useful when you want to install WingetUI on a computer that does not have the Microsoft Store installed or that has no access to the internet. The process is _harder_ than the [Microsoft Store Installation](microsoft-store-installation), but it is still easy for an average user.
+You can also install the app through [Scoop](https://scoop.sh/) (⚠️might cause issues, please install manually for the moment) since it's part of the Extras bucket (scoop bucket add extras).
 
- 1. Download WingetUI from the one of the following sources:
- - [MajorGeeks](https://m.majorgeeks.com/files/details/wingetui.html)<br>
- - [SoftPedia](https://www.softpedia.com/get/Desktop-Enhancements/Clocks-Time-Management/WingetUI.shtml)<br>
- - [Github Releases](https://tracker.iplocation.net/holc/latest)<br>
- - [SomePythonThings](https://www.somepythonthings.tk/programs/wingetui/#downloadSection)<br>
-
- 2. Bypass Windows Defender Smartscreen by clicking on <kbd>More Info</kbd> and then on <kbd>Run anyway</kbd><br>
-     ![Defender Smart Screen Installation Screen](https://github.com/martinet101/WingetUI/blob/main/media/smartscreen1.jpg?raw=true)&nbsp;![Defender Smart Screen Run Anyway Screen](https://github.com/martinet101/WingetUI/blob/main/media/smartscreen2.jpg?raw=true)<br><br>
- 3. Install the program as normal:<br>![image](https://user-images.githubusercontent.com/53119851/166157099-0b67198b-9075-4e27-a9ef-6b98d9c229ba.png)<br><br>
- 4. The clock should start automatically when the installation is finished.
-
+To install it that way, execute the following in a CLI: scoop install wingetui
 
 <br><br>
 _You have arrived at the end of the section. [Return to top](#wingetui)_
 ***
 <br><br>
-
 
 # Running and building the source code
 Cloning the source code is useful to be able to test WingetUI's source code, to debug it, to modify it, and even to build your custom WingetUI version with your custom features or fixes. Though this steps are really intuitive and are the same that most software use, here are the detailed steps required to achieve that.
@@ -144,7 +120,6 @@ python __init__.py
 _You have arrived at the end of the section. [Return to top](#wingetui)_
 ***
 <br><br>
-
 
 # Common Problems
 
