@@ -18,7 +18,6 @@ AppGet was supported in release 0.3, but since that project has been discontinue
     - [Installing dependencies](#installing-dependencies)
     - [Running the source code](#running-the-source-code)
     - [Building WingetUI from source](#building-wingetui-from-source)
-5. [Third-party libraries](#third-party-libraries)
 
 # WingetUI Installation
 
@@ -104,31 +103,10 @@ pip install -r ./requirements.txt
 ```powershell
 python __init__.py
 ```
-4. If everything works fine, WingetUI should launch. Nothing will be printed on-screen, to see the logs you'll need to right-click any clock -> <kbd>WingetUI settings</kbd> -> **Debugging information** -> <kbd>Open log</kbd> 
-<br><br>
 ## Building WingetUI from source
 1. Open the WingetUI local folder and navigate to the root folder of the repository
 2. Run `build.bat` to build a standalone executable file. If the process finishes successfully, a file named `WingetUI.exe` will be generated on the same folder.
 2. Run `build_debugging.bat` to build a debuggable executable. If the process finishes successfully, a folder named `__init__` will be generated on the same folder. Access this folder and run the file named `__init__.exe`. A console will appear and WingetUI will run in debugging mode
-
-
-<br><br>
-_You have arrived at the end of the section. [Return to top](#wingetui)_
-***
-<br><br>
-
-# Third-party libraries
-
-WingetUI has been completely made using [Python 3.10](https://www.python.org/), and it uses some open-source libraries in order to work:
- -  [PyAutoGui](https://github.com/asweigart/pyautogui), to recreate <kbd>Win</kbd>+<kbd>N</kbd> and <kbd>Win</kbd>+<kbd>D</kbd> key presses
- -  [Win32mica](https://github.com/martinet101/pymica), to add the mica effect on the settings window. This module was made by me :)
- -  [PyWin32](https://github.com/mhammond/pywin32), bindings to the Win32 API, in order to detect full screen windows
- -  [PyQt5 (Qt)](https://www.qt.io/qt-for-python), to provide the Clock UI, the Settings Window UI and eventually the First Run UI
- -  [Psutil](https://github.com/giampaolo/psutil), to monitor WingetUI's memory usage and prevent memory leaks
- -  [PyInstaller](https://github.com/pyinstaller/pyinstaller), to build all this stuff in a single .exe file
- -  [PythonBlurBehind](https://github.com/Peticali/PythonBlurBehind), to give a nice acrylic background to the clock context menu
- - [Frameless Window](https://github.com/mustafaahci/FramelessWindow): Have nice dialogs and a nice frameless Settings window
- - [WNFUN](https://github.com/ionescu007/wnfun): Read the Windows Notification Facility from the Win32 API
 
 
 <br><br>
